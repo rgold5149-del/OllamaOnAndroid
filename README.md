@@ -1,6 +1,16 @@
 # OllamaOnAndroid
 Steps to get Ollama up and running on Android Environments
 
+## Muse music studio prototype
+
+This repository also includes a self-contained browser prototype for a prompt-based music studio. It runs without a build step or package installation:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000). Describe a song, choose its style and mood, and select **Make my song**. The prototype saves creations and favorites in browser storage and plays short, locally synthesized previews using the Web Audio API. It does **not** connect to Mureka or an AI music-generation service; the previews are a functional stand-in, not generated recordings.
+
 
 # Ollama on Android using Termux
 
